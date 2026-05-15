@@ -1,0 +1,88 @@
+/* Card Components */
+
+.card-base {
+  background: #fff;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.card-base:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.card-padded {
+  padding: 1.25rem;
+}
+
+.card-sm-padded {
+  padding: 1rem;
+}
+
+.card-compact {
+  padding: 0.75rem 1rem;
+}
+
+.card-header-base {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.card-body-base {
+  padding: 1.25rem;
+}
+
+.card-footer-base {
+  padding: 1rem 1.25rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.card-glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.card-elevate {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.card-elevate:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Page card */
+.page-card {
+  background: #fff;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+/* Alert / Flash */
+.alert {
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+.alert-success {
+  background: #f0fff4;
+  border: 1px solid #c6f6d5;
+  color: #276749;
+}
+.alert-error,
+.alert-danger {
+  background: #fff5f5;
+  border: 1px solid #fed7d7;
+  color: #9b2c2c;
+}
+.alert-info {
+  background: #ebf8ff;
+  border: 1px solid #bee3f8;
+  color: #2a4365;
+}
+.alert-warning {
+  background: #fffff0;
+  border: 1px solid #fefcbf;
+  color: #744210;
+}

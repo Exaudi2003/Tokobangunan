@@ -1,0 +1,240 @@
+// AdminLTE 4 + Bootstrap 5 (for admin panel only)
+$fa-font-path: '../webfonts';
+
+$primary: #d35400;
+$primary-dark: #b84900;
+$primary-light: #e67e22;
+$secondary: #2c3e50;
+$success: #27ae60;
+$info: #2980b9;
+$warning: #f39c12;
+$danger: #c0392b;
+$light: #f8f9fa;
+$dark: #1a252f;
+
+$font-family-sans-serif: 'Inter', 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+
+@import '~bootstrap5/scss/bootstrap';
+@import '~@fortawesome/fontawesome-free/scss/fontawesome';
+@import '~@fortawesome/fontawesome-free/scss/solid';
+@import '~@fortawesome/fontawesome-free/scss/regular';
+@import '~@fortawesome/fontawesome-free/scss/brands';
+
+// ──────────────────────────────────────────────
+// Modern AdminLTE Overrides
+// ──────────────────────────────────────────────
+
+// Brand gradient for sidebar
+.app-sidebar {
+    .sidebar-brand {
+        background: linear-gradient(135deg, $primary, $primary-light) !important;
+
+        .brand-link {
+            color: #fff !important;
+        }
+    }
+}
+
+// Sidebar nav hover/active glow
+.sidebar-menu .nav-item {
+    .nav-link {
+        border-radius: 8px;
+        margin: 2px 8px;
+        transition: all 0.25s ease;
+
+        &:hover {
+            background: rgba($primary, 0.12) !important;
+            transform: translateX(3px);
+        }
+
+        &.active {
+            background: linear-gradient(135deg, $primary, $primary-light) !important;
+            box-shadow: 0 4px 14px rgba($primary, 0.35);
+            color: #fff !important;
+
+            .nav-icon {
+                color: #fff !important;
+            }
+        }
+    }
+}
+
+// Navbar improvements
+.app-header {
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06) !important;
+}
+
+// User avatar in navbar
+.user-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, $primary, $primary-light);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.85rem;
+    margin-right: 6px;
+}
+
+.user-avatar-lg {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+    font-weight: 800;
+    font-size: 1.4rem;
+}
+
+// Cards with hover shadow
+.card {
+    border: none !important;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+
+    &:hover {
+        box-shadow: 0 6px 24px rgba(0,0,0,0.1);
+    }
+
+    .card-header {
+        background: #fff;
+        border-bottom: 1px solid rgba(0,0,0,0.05);
+        font-weight: 700;
+        font-size: 0.95rem;
+    }
+}
+
+// Tables
+.table {
+    thead th {
+        font-weight: 700;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        border-bottom: 2px solid var(--bs-border-color);
+        color: var(--bs-secondary-color);
+    }
+
+    tbody tr {
+        transition: background 0.15s;
+
+        &:hover {
+            background: rgba($primary, 0.03);
+        }
+    }
+}
+
+// Buttons
+.btn {
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    transition: all 0.2s;
+
+    &:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    }
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, $primary, $primary-dark) !important;
+    border: none;
+}
+
+.btn-success {
+    background: linear-gradient(135deg, $success, darken($success, 8%)) !important;
+    border: none;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, $danger, darken($danger, 8%)) !important;
+    border: none;
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, $warning, darken($warning, 8%)) !important;
+    border: none;
+    color: #fff !important;
+}
+
+.btn-info {
+    background: linear-gradient(135deg, $info, darken($info, 8%)) !important;
+    border: none;
+    color: #fff !important;
+}
+
+// Small-box stat cards
+.small-box {
+    border-radius: 12px !important;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+
+    &:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 32px rgba(0,0,0,0.15);
+    }
+
+    .inner {
+        padding: 1.25rem 1.5rem;
+    }
+
+    h3 {
+        font-weight: 800;
+    }
+
+    .icon {
+        font-size: 4.5rem;
+        opacity: 0.15;
+    }
+}
+
+// Badges
+.badge {
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+// Alerts
+.alert {
+    border-radius: 10px;
+    border: none !important;
+    font-weight: 500;
+}
+
+// Breadcrumb
+.breadcrumb {
+    .breadcrumb-item {
+        a {
+            color: var(--bs-primary);
+            text-decoration: none;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+// Pagination
+.pagination {
+    gap: 0.15rem;
+
+    .page-link {
+        border-radius: 8px !important;
+        font-weight: 500;
+        border: 1px solid var(--bs-border-color);
+        padding: 0.4rem 0.8rem;
+    }
+
+    .page-item.active .page-link {
+        background: $primary;
+        border-color: $primary;
+        box-shadow: 0 4px 10px rgba($primary, 0.3);
+    }
+}

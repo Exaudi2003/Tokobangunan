@@ -1,0 +1,95 @@
+// Toko Bangunan — Custom Theme
+$body-bg: #f0f2f5;
+$body-color: #2c3e50;
+
+// Typography
+$font-family-sans-serif: 'Inter', 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+$font-size-base: 0.95rem;
+$line-height-base: 1.7;
+$headings-font-weight: 700;
+
+// Colors — Construction theme
+$blue: #2980b9;
+$indigo: #4a69bd;
+$purple: #8e44ad;
+$pink: #e84393;
+$red: #c0392b;
+$orange: #d35400;
+$yellow: #f39c12;
+$green: #27ae60;
+$teal: #1abc9c;
+$cyan: #00b894;
+
+$primary: #d35400;
+$secondary: #2c3e50;
+$success: #27ae60;
+$info: #2980b9;
+$warning: #f39c12;
+$danger: #c0392b;
+$light: #f8f9fa;
+$dark: #1a252f;
+
+// Navbar
+$navbar-dark-color: rgba(#fff, 0.9);
+$navbar-dark-hover-color: #fff;
+$navbar-dark-active-color: #fff;
+$navbar-padding-y: 0.75rem;
+
+// Cards
+$card-border-radius: 12px;
+$card-border-width: 0;
+$card-cap-bg: #fff;
+$card-bg: #fff;
+$card-box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+
+// Buttons
+$btn-border-radius: 8px;
+$btn-border-radius-lg: 10px;
+$btn-border-radius-sm: 6px;
+$btn-font-weight: 600;
+$btn-padding-y: 0.5rem;
+$btn-padding-x: 1.25rem;
+
+// Inputs
+$input-border-radius: 8px;
+$input-border-radius-lg: 10px;
+$input-border-radius-sm: 6px;
+$input-focus-border-color: $primary;
+$input-focus-box-shadow: 0 0 0 0.2rem rgba($primary, 0.15);
+$input-border-color: #dce1e8;
+
+// Tables
+$table-border-color: #edf0f3;
+$table-head-bg: #f8f9fa;
+$table-accent-bg: #fafbfc;
+
+// Badges
+$badge-border-radius: 6px;
+$badge-font-weight: 600;
+$badge-padding-y: 0.35em;
+$badge-padding-x: 0.65em;
+
+// Alerts
+$alert-border-radius: 10px;
+$alert-border-width: 0;
+
+// Breadcrumbs
+$breadcrumb-bg: transparent;
+$breadcrumb-padding-y: 0;
+$breadcrumb-padding-x: 0;
+
+// Modals
+$modal-border-radius: 14px;
+$modal-header-border-color: #edf0f3;
+$modal-footer-border-color: #edf0f3;
+
+// Pagination
+$pagination-border-radius: 8px;
+$pagination-color: $secondary;
+$pagination-active-bg: $primary;
+$pagination-active-border-color: $primary;
+$pagination-hover-color: $primary;
+
+// List groups
+$list-group-border-color: #edf0f3;
+$list-group-border-radius: 10px;
